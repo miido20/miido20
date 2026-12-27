@@ -1,12 +1,9 @@
-- 👋 Hi, I’m @miido20
-- 👀 I’m interested in
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# Hi, I'm Mohamed Ahmed
 
-<!---
-miido20/miido20 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Computer Science graduate with a cybersecurity concentration, building toward **cloud security**.
+
+- **Now:** Telco AIOps trainee at ITI (5G, core networks, telco cloud)
+- **Learning:** AWS security, Terraform, Kubernetes
+- **Building:** a secure AWS environment with Terraform
+- **Background:** AI-driven network forensics, plus internships at Orange Business and Buguard
+- **Contact:** [LinkedIn](https://www.linkedin.com/in/mohamed-ahmed-b918b219b)
